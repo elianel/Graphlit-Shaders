@@ -1,0 +1,2151 @@
+{
+    "data": {
+        "shaderName": "Graphlit/Elian/Toon (AudioLink)",
+        "properties": [
+            {
+                "guid": "75870dec-983a-4ddd-9da2-8370764ba786",
+                "referenceName": "_Cutoff",
+                "displayName": "Alpha Cutoff",
+                "type": 1,
+                "customAttributes": "",
+                "defaultAttributes": 4,
+                "rangeX": 0.0,
+                "rangeY": 1.0,
+                "_value": "0.5",
+                "_autoKeywordName": "",
+                "_defaultTexture": "",
+                "_defaultTextureObject": {
+                    "instanceID": 0
+                },
+                "declaration": 0,
+                "keywordPassFlags": 0
+            },
+            {
+                "guid": "e1ca94b3-4667-4599-958b-3255724b8029",
+                "referenceName": "_Color",
+                "displayName": "Color",
+                "type": 5,
+                "customAttributes": "",
+                "defaultAttributes": 0,
+                "rangeX": 0.0,
+                "rangeY": 0.0,
+                "_value": "(1.00, 1.00, 1.00, 1.00)",
+                "_autoKeywordName": "",
+                "_defaultTexture": "",
+                "_defaultTextureObject": {
+                    "instanceID": 0
+                },
+                "declaration": 0,
+                "keywordPassFlags": 0
+            },
+            {
+                "guid": "1def5047-ee96-4414-98df-73a3507eaedd",
+                "referenceName": "_MainTex",
+                "displayName": "Main Texture",
+                "type": 7,
+                "customAttributes": "",
+                "defaultAttributes": 0,
+                "rangeX": 0.0,
+                "rangeY": 0.0,
+                "_value": "",
+                "_autoKeywordName": "",
+                "_defaultTexture": "",
+                "_defaultTextureObject": {
+                    "fileID": 2800000,
+                    "guid": "c293e15432494c328ab80f562a2b899e",
+                    "type": 3
+                },
+                "declaration": 0,
+                "keywordPassFlags": 0
+            },
+            {
+                "guid": "6389873f-8ac5-4dfa-9aa9-de308470bae4",
+                "referenceName": "_Normal",
+                "displayName": "Normal",
+                "type": 7,
+                "customAttributes": "",
+                "defaultAttributes": 64,
+                "rangeX": 0.0,
+                "rangeY": 0.0,
+                "_value": "bump",
+                "_autoKeywordName": "",
+                "_defaultTexture": "",
+                "_defaultTextureObject": {
+                    "instanceID": 0
+                },
+                "declaration": 0,
+                "keywordPassFlags": -1
+            },
+            {
+                "guid": "1c37b385-c1af-415f-b96e-13f36ffb0f6f",
+                "referenceName": "_",
+                "displayName": "Alpha Mask",
+                "type": 7,
+                "customAttributes": "",
+                "defaultAttributes": 0,
+                "rangeX": 0.0,
+                "rangeY": 0.0,
+                "_value": "",
+                "_autoKeywordName": "",
+                "_defaultTexture": "",
+                "_defaultTextureObject": {
+                    "instanceID": 0
+                },
+                "declaration": 0,
+                "keywordPassFlags": -1
+            },
+            {
+                "guid": "06151f0b-8baf-42a2-8d6d-73bc34fb43ba",
+                "referenceName": "_ShadowColor",
+                "displayName": "Color",
+                "type": 5,
+                "customAttributes": "[Header(Layer 1)]\n[Folder(Toon Shadow)]",
+                "defaultAttributes": 0,
+                "rangeX": 0.0,
+                "rangeY": 0.0,
+                "_value": "(0.82, 0.76, 0.85, 1.00)",
+                "_autoKeywordName": "",
+                "_defaultTexture": "",
+                "_defaultTextureObject": {
+                    "instanceID": 0
+                },
+                "declaration": 0,
+                "keywordPassFlags": 0
+            },
+            {
+                "guid": "6dbcf349-554e-4ca3-af7e-d747b0e7793a",
+                "referenceName": "_Shadow2ndColor",
+                "displayName": "Color",
+                "type": 5,
+                "customAttributes": "[Header(Layer 2)]\n[Folder(Toon Shadow)]",
+                "defaultAttributes": 0,
+                "rangeX": 0.0,
+                "rangeY": 0.0,
+                "_value": "(0.68, 0.66, 0.79, 1.00)",
+                "_autoKeywordName": "",
+                "_defaultTexture": "",
+                "_defaultTextureObject": {
+                    "instanceID": 0
+                },
+                "declaration": 0,
+                "keywordPassFlags": 0
+            },
+            {
+                "guid": "55ae5405-d47f-43ba-91b8-e78c73e9591f",
+                "referenceName": "_ShadowBorderRange",
+                "displayName": "Border Range",
+                "type": 1,
+                "customAttributes": "\n[Folder(Toon Shadow)]",
+                "defaultAttributes": 0,
+                "rangeX": 0.0,
+                "rangeY": 1.0,
+                "_value": "0.08",
+                "_autoKeywordName": "",
+                "_defaultTexture": "",
+                "_defaultTextureObject": {
+                    "instanceID": 0
+                },
+                "declaration": 0,
+                "keywordPassFlags": 0
+            },
+            {
+                "guid": "3a12811e-32b3-4559-982a-dd53b07f0512",
+                "referenceName": "_Shadow2ndBorder",
+                "displayName": "Border",
+                "type": 1,
+                "customAttributes": "\n[Folder(Toon Shadow)]",
+                "defaultAttributes": 0,
+                "rangeX": 0.0,
+                "rangeY": 1.0,
+                "_value": "0.15",
+                "_autoKeywordName": "",
+                "_defaultTexture": "",
+                "_defaultTextureObject": {
+                    "instanceID": 0
+                },
+                "declaration": 0,
+                "keywordPassFlags": 0
+            },
+            {
+                "guid": "4c8eaa25-a004-468c-badc-e237b0dd38a2",
+                "referenceName": "_ShadowMainStrength",
+                "displayName": "Contrast",
+                "type": 1,
+                "customAttributes": "[Folder(Toon Shadow)]",
+                "defaultAttributes": 0,
+                "rangeX": 0.0,
+                "rangeY": 1.0,
+                "_value": "0",
+                "_autoKeywordName": "",
+                "_defaultTexture": "",
+                "_defaultTextureObject": {
+                    "instanceID": 0
+                },
+                "declaration": 0,
+                "keywordPassFlags": 0
+            },
+            {
+                "guid": "9b321213-aabc-4028-b355-10559e8458ec",
+                "referenceName": "_ShadowBlur",
+                "displayName": "Blur",
+                "type": 1,
+                "customAttributes": "\n[Folder(Toon Shadow)]",
+                "defaultAttributes": 0,
+                "rangeX": 0.0,
+                "rangeY": 1.0,
+                "_value": "0.1",
+                "_autoKeywordName": "",
+                "_defaultTexture": "",
+                "_defaultTextureObject": {
+                    "instanceID": 0
+                },
+                "declaration": 0,
+                "keywordPassFlags": 0
+            },
+            {
+                "guid": "f0d53a4e-4974-4670-b10a-c291dfcc542c",
+                "referenceName": "_ShadowBorder",
+                "displayName": "Border",
+                "type": 1,
+                "customAttributes": "\n[Folder(Toon Shadow)]",
+                "defaultAttributes": 0,
+                "rangeX": 0.0,
+                "rangeY": 1.0,
+                "_value": "0.5",
+                "_autoKeywordName": "",
+                "_defaultTexture": "",
+                "_defaultTextureObject": {
+                    "instanceID": 0
+                },
+                "declaration": 0,
+                "keywordPassFlags": 0
+            },
+            {
+                "guid": "0ea8ff37-6ac1-48dd-86dd-56dc1248c170",
+                "referenceName": "_ShadowBorderColor",
+                "displayName": "Border Color",
+                "type": 5,
+                "customAttributes": "[Header(Border)]\n[Folder(Toon Shadow)]",
+                "defaultAttributes": 0,
+                "rangeX": 0.0,
+                "rangeY": 0.0,
+                "_value": "(1.00, 0.10, 0.00, 1.00)",
+                "_autoKeywordName": "",
+                "_defaultTexture": "",
+                "_defaultTextureObject": {
+                    "instanceID": 0
+                },
+                "declaration": 0,
+                "keywordPassFlags": 0
+            },
+            {
+                "guid": "2c0a29d5-6aac-4416-9086-ee1f4d7d004d",
+                "referenceName": "_Shadow2ndBlur",
+                "displayName": "Blur",
+                "type": 1,
+                "customAttributes": "\n[Folder(Toon Shadow)]",
+                "defaultAttributes": 0,
+                "rangeX": 0.0,
+                "rangeY": 1.0,
+                "_value": "0.4",
+                "_autoKeywordName": "",
+                "_defaultTexture": "",
+                "_defaultTextureObject": {
+                    "instanceID": 0
+                },
+                "declaration": 0,
+                "keywordPassFlags": 0
+            },
+            {
+                "guid": "2f675410-ba97-4ce0-aa12-d3aa3cd8bead",
+                "referenceName": "_ShadowStrength",
+                "displayName": "Shadow Strength",
+                "type": 1,
+                "customAttributes": "[Folder(Toon Shadow)]",
+                "defaultAttributes": 0,
+                "rangeX": 0.0,
+                "rangeY": 1.0,
+                "_value": "1",
+                "_autoKeywordName": "",
+                "_defaultTexture": "",
+                "_defaultTextureObject": {
+                    "instanceID": 0
+                },
+                "declaration": 0,
+                "keywordPassFlags": 0
+            },
+            {
+                "guid": "5a8a7a23-9ff3-4c25-bab9-6139ffe2448c",
+                "referenceName": "_",
+                "displayName": "Enable Matcap",
+                "type": 12,
+                "customAttributes": "",
+                "defaultAttributes": 0,
+                "rangeX": 0.0,
+                "rangeY": 0.0,
+                "_value": "",
+                "_autoKeywordName": "",
+                "_defaultTexture": "",
+                "_defaultTextureObject": {
+                    "instanceID": 0
+                },
+                "declaration": 0,
+                "keywordPassFlags": -1
+            },
+            {
+                "guid": "970a01f3-950e-401e-8b41-66cb5f5941c5",
+                "referenceName": "_",
+                "displayName": "Matcap",
+                "type": 7,
+                "customAttributes": "",
+                "defaultAttributes": 0,
+                "rangeX": 0.0,
+                "rangeY": 0.0,
+                "_value": "",
+                "_autoKeywordName": "",
+                "_defaultTexture": "",
+                "_defaultTextureObject": {
+                    "fileID": 2800000,
+                    "guid": "83e8713eb74f6074daaac6cead5cdd7b",
+                    "type": 3
+                },
+                "declaration": 0,
+                "keywordPassFlags": -1
+            },
+            {
+                "guid": "7897a657-a77c-4ff7-a5b9-0009b274a459",
+                "referenceName": "_",
+                "displayName": "Emission Map",
+                "type": 7,
+                "customAttributes": "",
+                "defaultAttributes": 0,
+                "rangeX": 0.0,
+                "rangeY": 0.0,
+                "_value": "",
+                "_autoKeywordName": "",
+                "_defaultTexture": "",
+                "_defaultTextureObject": {
+                    "fileID": 2800000,
+                    "guid": "2314b0da467468a4c99dc6c5fc9e06f7",
+                    "type": 3
+                },
+                "declaration": 0,
+                "keywordPassFlags": -1
+            },
+            {
+                "guid": "ebe11033-6131-41b1-a65d-61647f5c0ec5",
+                "referenceName": "_",
+                "displayName": "Enable Emission",
+                "type": 12,
+                "customAttributes": "",
+                "defaultAttributes": 0,
+                "rangeX": 0.0,
+                "rangeY": 0.0,
+                "_value": "",
+                "_autoKeywordName": "",
+                "_defaultTexture": "",
+                "_defaultTextureObject": {
+                    "instanceID": 0
+                },
+                "declaration": 0,
+                "keywordPassFlags": -1
+            },
+            {
+                "guid": "c88db206-9052-4967-8baf-dc6dc7d41896",
+                "referenceName": "_",
+                "displayName": "Emission Multiply Base",
+                "type": 1,
+                "customAttributes": "",
+                "defaultAttributes": 0,
+                "rangeX": 0.0,
+                "rangeY": 1.0,
+                "_value": "",
+                "_autoKeywordName": "",
+                "_defaultTexture": "",
+                "_defaultTextureObject": {
+                    "instanceID": 0
+                },
+                "declaration": 0,
+                "keywordPassFlags": -1
+            },
+            {
+                "guid": "bca7963c-e734-49b3-9d8c-0b840b2c1735",
+                "referenceName": "_EnableRealisticLighting",
+                "displayName": "EnableRealisticLighting",
+                "type": 12,
+                "customAttributes": "[Folder(Lighting)]",
+                "defaultAttributes": 0,
+                "rangeX": 0.0,
+                "rangeY": 0.0,
+                "_value": "1",
+                "_autoKeywordName": "",
+                "_defaultTexture": "",
+                "_defaultTextureObject": {
+                    "instanceID": 0
+                },
+                "declaration": 0,
+                "keywordPassFlags": -1
+            },
+            {
+                "guid": "bef25afd-3090-4109-ab02-57b80d27cd4f",
+                "referenceName": "_RimPower",
+                "displayName": "Rim Power",
+                "type": 1,
+                "customAttributes": "[Folder(Rim Shade)]",
+                "defaultAttributes": 0,
+                "rangeX": 0.0,
+                "rangeY": 5.0,
+                "_value": "",
+                "_autoKeywordName": "",
+                "_defaultTexture": "",
+                "_defaultTextureObject": {
+                    "instanceID": 0
+                },
+                "declaration": 0,
+                "keywordPassFlags": -1
+            },
+            {
+                "guid": "34eeb65f-e4a8-4b05-ab48-cfc67e4a0a73",
+                "referenceName": "_RimColor",
+                "displayName": "Rim Color",
+                "type": 5,
+                "customAttributes": "[Folder(Rim Shade)]",
+                "defaultAttributes": 0,
+                "rangeX": 0.0,
+                "rangeY": 0.0,
+                "_value": "(0.79, 0.79, 0.79, 1.00)",
+                "_autoKeywordName": "",
+                "_defaultTexture": "",
+                "_defaultTextureObject": {
+                    "instanceID": 0
+                },
+                "declaration": 0,
+                "keywordPassFlags": -1
+            },
+            {
+                "guid": "3d506547-4057-489c-b7bc-125ec05f19ae",
+                "referenceName": "_FresnelPower",
+                "displayName": "Fresnel Power",
+                "type": 1,
+                "customAttributes": "[Folder(Rim Shade)]",
+                "defaultAttributes": 0,
+                "rangeX": -1.0,
+                "rangeY": 10.0,
+                "_value": "1.553",
+                "_autoKeywordName": "",
+                "_defaultTexture": "",
+                "_defaultTextureObject": {
+                    "instanceID": 0
+                },
+                "declaration": 0,
+                "keywordPassFlags": -1
+            },
+            {
+                "guid": "86b4d104-91af-4022-9b5b-23dc46d0b502",
+                "referenceName": "_EnableOutlines",
+                "displayName": "Enable Outlines",
+                "type": 12,
+                "customAttributes": "[Folder(Outline)]",
+                "defaultAttributes": 0,
+                "rangeX": 0.0,
+                "rangeY": 0.0,
+                "_value": "",
+                "_autoKeywordName": "",
+                "_defaultTexture": "",
+                "_defaultTextureObject": {
+                    "instanceID": 0
+                },
+                "declaration": 0,
+                "keywordPassFlags": -1
+            },
+            {
+                "guid": "2b76b1e2-f151-4d21-bb7a-74d8f724dbc9",
+                "referenceName": "_OutlineScale",
+                "displayName": "Outline Scale",
+                "type": 1,
+                "customAttributes": "[Folder(Outline)]",
+                "defaultAttributes": 0,
+                "rangeX": 0.0,
+                "rangeY": 1.0,
+                "_value": "0",
+                "_autoKeywordName": "",
+                "_defaultTexture": "",
+                "_defaultTextureObject": {
+                    "instanceID": 0
+                },
+                "declaration": 0,
+                "keywordPassFlags": -1
+            },
+            {
+                "guid": "41fcb047-6959-4c9f-831f-be54cf50c861",
+                "referenceName": "_OutlineMask",
+                "displayName": "Outline Mask",
+                "type": 7,
+                "customAttributes": "[Folder(Outline)]",
+                "defaultAttributes": 0,
+                "rangeX": 0.0,
+                "rangeY": 0.0,
+                "_value": "white",
+                "_autoKeywordName": "",
+                "_defaultTexture": "",
+                "_defaultTextureObject": {
+                    "instanceID": 0
+                },
+                "declaration": 0,
+                "keywordPassFlags": -1
+            },
+            {
+                "guid": "1548a7da-baab-4aec-a3f3-ce81a480cde3",
+                "referenceName": "_OutlineColor",
+                "displayName": "Outline Color",
+                "type": 5,
+                "customAttributes": "[Folder(Outline)]",
+                "defaultAttributes": 0,
+                "rangeX": 0.0,
+                "rangeY": 0.0,
+                "_value": "(1.00, 0.65, 0.65, 1.00)",
+                "_autoKeywordName": "",
+                "_defaultTexture": "",
+                "_defaultTextureObject": {
+                    "instanceID": 0
+                },
+                "declaration": 0,
+                "keywordPassFlags": -1
+            },
+            {
+                "guid": "330cfd2e-bdbe-4f8b-9bc1-3750ca59e290",
+                "referenceName": "",
+                "displayName": "Integer",
+                "type": 6,
+                "customAttributes": "",
+                "defaultAttributes": 0,
+                "rangeX": 0.0,
+                "rangeY": 0.0,
+                "_value": "",
+                "_autoKeywordName": "",
+                "_defaultTexture": "",
+                "_defaultTextureObject": {
+                    "instanceID": 0
+                },
+                "declaration": 0,
+                "keywordPassFlags": -1
+            }
+        ],
+        "precision": 0,
+        "defaultPreviewState": 1,
+        "customEditor": "",
+        "fallback": "",
+        "include": "",
+        "outlinePass": 0,
+        "depthFillPass": false,
+        "stencil": false,
+        "vrcFallbackTags": {
+            "type": 1,
+            "mode": 0,
+            "doubleSided": false
+        },
+        "unlocked": false,
+        "subgraphOutputs": [],
+        "subgraphInputs": [],
+        "subgraphOutputIdCounter": 0
+    },
+    "nodes": [
+        {
+            "type": "Graphlit.FloatNode",
+            "guid": "021b14f6-c826-4868-8e33-5939e0b0c73b",
+            "x": 48,
+            "y": 571,
+            "connections": [],
+            "precision": 0,
+            "preview": 0,
+            "previewDisabled": true,
+            "data": "{\"_value\":0.0}"
+        },
+        {
+            "type": "Graphlit.Texture2DPropertyNode",
+            "guid": "02c89cad-e9ee-4421-a68d-33d0b618c4e3",
+            "x": -103,
+            "y": 633,
+            "connections": [],
+            "precision": 1,
+            "preview": 0,
+            "previewDisabled": true,
+            "data": "{\"_ref\":\"970a01f3-950e-401e-8b41-66cb5f5941c5\"}"
+        },
+        {
+            "type": "Graphlit.CustomFunctionNode",
+            "guid": "03b4cff7-f807-4960-a0a8-60837a8ddbf3",
+            "x": 294,
+            "y": 1341,
+            "connections": [
+                {
+                    "a": 103,
+                    "b": 1,
+                    "node": "7066a09d-9040-4977-a9c0-21a7dc405c4d"
+                },
+                {
+                    "a": 104,
+                    "b": 2,
+                    "node": "7066a09d-9040-4977-a9c0-21a7dc405c4d"
+                },
+                {
+                    "a": 106,
+                    "b": 3,
+                    "node": "7066a09d-9040-4977-a9c0-21a7dc405c4d"
+                },
+                {
+                    "a": 2,
+                    "b": 5,
+                    "node": "702b1d2b-a3b7-47f1-90f7-261374d21c76"
+                },
+                {
+                    "a": 0,
+                    "b": 6,
+                    "node": "ae19ad00-7dd5-411d-b7cb-7062d02612c1"
+                },
+                {
+                    "a": 0,
+                    "b": 7,
+                    "node": "cb830d7c-805a-493f-a573-3a5784b7198e"
+                },
+                {
+                    "a": 2,
+                    "b": 8,
+                    "node": "8d377080-f1ac-480a-8beb-6a0663c13db6"
+                },
+                {
+                    "a": 0,
+                    "b": 9,
+                    "node": "be53a036-3509-4c40-a964-96daf3ef8e4d"
+                },
+                {
+                    "a": 0,
+                    "b": 10,
+                    "node": "bb0eb7d0-0749-4b46-aa44-a41e809e0567"
+                },
+                {
+                    "a": 0,
+                    "b": 14,
+                    "node": "70009cf3-cc06-49c7-adb1-802930123d76"
+                },
+                {
+                    "a": 0,
+                    "b": 15,
+                    "node": "6ba81279-ab96-4ab4-8c44-7100abac8148"
+                },
+                {
+                    "a": 0,
+                    "b": 16,
+                    "node": "05559c03-8aec-49d4-84bd-a6376e824df5"
+                }
+            ],
+            "precision": 0,
+            "preview": 0,
+            "previewDisabled": true,
+            "data": "{\"_code\":\"void CustomFunction(float3 In, out float3 Out)\\n{\\n  Out = In;\\n}\",\"_file\":\"10900000|42fecaeeebecd4a449f4c88a7df51734\",\"_shaderInclude\":{\"instanceID\":0},\"_useFile\":true}"
+        },
+        {
+            "type": "Graphlit.BranchNode",
+            "guid": "03f8c2d2-3170-4e28-b288-11934d45f050",
+            "x": 980,
+            "y": 370,
+            "connections": [
+                {
+                    "a": 100,
+                    "b": 0,
+                    "node": "2c27091a-ca94-477e-a5bd-439e37c0ce02"
+                },
+                {
+                    "a": 2,
+                    "b": 1,
+                    "node": "3e343615-406e-4b05-b9a2-04ce7870e3f7"
+                },
+                {
+                    "a": 2,
+                    "b": 2,
+                    "node": "8c9f384e-299e-40bc-a5ec-72c42ef41799"
+                }
+            ],
+            "precision": 0,
+            "preview": 0,
+            "previewDisabled": true,
+            "data": "{\"_dynamicBranch\":false}"
+        },
+        {
+            "type": "Graphlit.BooleanConstantNode",
+            "guid": "05559c03-8aec-49d4-84bd-a6376e824df5",
+            "x": 180,
+            "y": 1857,
+            "connections": [],
+            "precision": 0,
+            "preview": 0,
+            "previewDisabled": true,
+            "data": "{\"_value\":true}"
+        },
+        {
+            "type": "Graphlit.BranchNode",
+            "guid": "0856ce33-64e4-405a-a9b4-d2dbc9b72e16",
+            "x": 187,
+            "y": 474,
+            "connections": [
+                {
+                    "a": 0,
+                    "b": 0,
+                    "node": "8f65d142-631e-4608-9d8d-4eb9e8780492"
+                },
+                {
+                    "a": 2,
+                    "b": 1,
+                    "node": "83ea4f3f-f4fc-409b-b0cc-328f951580f1"
+                },
+                {
+                    "a": 0,
+                    "b": 2,
+                    "node": "021b14f6-c826-4868-8e33-5939e0b0c73b"
+                }
+            ],
+            "precision": 0,
+            "preview": 0,
+            "previewDisabled": true,
+            "data": "{\"_dynamicBranch\":true}"
+        },
+        {
+            "type": "Graphlit.FloatPropertyNode",
+            "guid": "09eac434-e4ca-40af-b236-c78cc86a722e",
+            "x": -875,
+            "y": 1644,
+            "connections": [],
+            "precision": 0,
+            "preview": 0,
+            "previewDisabled": true,
+            "data": "{\"_ref\":\"2f675410-ba97-4ce0-aa12-d3aa3cd8bead\"}"
+        },
+        {
+            "type": "Graphlit.SampleTexture2DNode",
+            "guid": "0bebd6b6-17d7-4796-88e3-aebacd8c6b08",
+            "x": 1157,
+            "y": 666,
+            "connections": [
+                {
+                    "a": 0,
+                    "b": 1,
+                    "node": "d0b470b4-8adb-4ea0-b707-28a2a2f2f058"
+                },
+                {
+                    "a": 102,
+                    "b": 0,
+                    "node": "2452f2e0-7873-4b94-92a1-d0cdbede0147"
+                }
+            ],
+            "precision": 0,
+            "preview": 0,
+            "previewDisabled": true,
+            "data": "{\"autoKeyword\":false}"
+        },
+        {
+            "type": "Graphlit.MaxNode",
+            "guid": "0e1d0e59-eea0-48f7-a29a-53f7b85cb2cc",
+            "x": 755,
+            "y": 390,
+            "connections": [
+                {
+                    "a": 2,
+                    "b": 0,
+                    "node": "8afa1a15-c7ee-4135-a20a-749126b7dfe4"
+                },
+                {
+                    "a": 0,
+                    "b": 1,
+                    "node": "5e9867ad-6198-4dff-a235-df6a070541ab"
+                }
+            ],
+            "precision": 0,
+            "preview": 0,
+            "previewDisabled": true,
+            "data": ""
+        },
+        {
+            "type": "Graphlit.NormalizeNode",
+            "guid": "113b7f98-84b3-4259-9a2f-e84802dcfdc9",
+            "x": 485,
+            "y": -8,
+            "connections": [
+                {
+                    "a": 0,
+                    "b": 0,
+                    "node": "b652b14f-50ce-4ccd-92ad-780209ee5236"
+                }
+            ],
+            "precision": 0,
+            "preview": 0,
+            "previewDisabled": true,
+            "data": ""
+        },
+        {
+            "type": "Graphlit.FetchVariableNode",
+            "guid": "15d1285e-f392-4bcf-8058-8dff5328ccd1",
+            "x": -1066,
+            "y": 1485,
+            "connections": [
+                {
+                    "a": 2,
+                    "b": 0,
+                    "node": "c907d1b3-84c7-46d4-9c51-e80031239f81"
+                }
+            ],
+            "precision": 0,
+            "preview": 0,
+            "previewDisabled": true,
+            "data": "{\"_name\":\"albedo\"}"
+        },
+        {
+            "type": "Graphlit.BooleanPropertyNode",
+            "guid": "203563b7-2c6b-4bad-aa03-fba3ed5e364b",
+            "x": -518,
+            "y": -493,
+            "connections": [],
+            "precision": 0,
+            "preview": 0,
+            "previewDisabled": true,
+            "data": "{\"_ref\":\"86b4d104-91af-4022-9b5b-23dc46d0b502\"}"
+        },
+        {
+            "type": "Graphlit.ColorPropertyNode",
+            "guid": "20ba2dcf-e878-4c26-b61a-75ee7e007cbf",
+            "x": 839,
+            "y": 26,
+            "connections": [],
+            "precision": 0,
+            "preview": 0,
+            "previewDisabled": true,
+            "data": "{\"_ref\":\"34eeb65f-e4a8-4b05-ab48-cfc67e4a0a73\"}"
+        },
+        {
+            "type": "Graphlit.FloatNode",
+            "guid": "21bc6757-edfe-49af-9daa-53527ccfe074",
+            "x": 322,
+            "y": 333,
+            "connections": [],
+            "precision": 0,
+            "preview": 0,
+            "previewDisabled": true,
+            "data": "{\"_value\":5.0}"
+        },
+        {
+            "type": "Graphlit.CustomFunctionNode",
+            "guid": "2452f2e0-7873-4b94-92a1-d0cdbede0147",
+            "x": 980,
+            "y": 760,
+            "connections": [
+                {
+                    "a": 2,
+                    "b": 1,
+                    "node": "d0b470b4-8adb-4ea0-b707-28a2a2f2f058"
+                }
+            ],
+            "precision": 0,
+            "preview": 0,
+            "previewDisabled": true,
+            "data": "{\"_code\":\"void CustomFunction(float3 In, out float3 Out)\\n{\\n\\tOut = In;\\n}\",\"_file\":\"\",\"_shaderInclude\":{\"fileID\":10900000,\"guid\":\"66a03437d6d37e44c9d754713b85ddf1\",\"type\":3},\"_useFile\":true}"
+        },
+        {
+            "type": "Graphlit.ClampNode",
+            "guid": "277de2f4-241e-47b1-a59c-197a07af2bd5",
+            "x": 1020,
+            "y": 130,
+            "connections": [
+                {
+                    "a": 2,
+                    "b": 0,
+                    "node": "61a295b2-3a15-4b3f-88ab-db89590f5160"
+                },
+                {
+                    "a": 0,
+                    "b": 1,
+                    "node": "c729371b-1191-4917-a132-f7a06d158388"
+                },
+                {
+                    "a": 0,
+                    "b": 2,
+                    "node": "f01919cc-f6e5-4a95-a9de-6a492e275460"
+                }
+            ],
+            "precision": 0,
+            "preview": 0,
+            "previewDisabled": true,
+            "data": ""
+        },
+        {
+            "type": "Graphlit.CustomFunctionNode",
+            "guid": "2c27091a-ca94-477e-a5bd-439e37c0ce02",
+            "x": 608,
+            "y": 233,
+            "connections": [],
+            "precision": 0,
+            "preview": 0,
+            "previewDisabled": true,
+            "data": "{\"_code\":\"void CustomFunction(float3 In, out float3 Out)\\n{\\n\\tOut = In;\\n}\",\"_file\":\"\",\"_shaderInclude\":{\"fileID\":10900000,\"guid\":\"7f818445447288e428dccc88604459f4\",\"type\":3},\"_useFile\":true}"
+        },
+        {
+            "type": "Graphlit.BooleanPropertyNode",
+            "guid": "2c287358-6478-4724-82a0-0285574f47ac",
+            "x": 995,
+            "y": 340,
+            "connections": [],
+            "precision": 0,
+            "preview": 0,
+            "previewDisabled": true,
+            "data": "{\"_ref\":\"ebe11033-6131-41b1-a65d-61647f5c0ec5\"}"
+        },
+        {
+            "type": "Graphlit.OutlinePassBranchNode",
+            "guid": "2d3e1600-767a-4f59-8775-391a045c5669",
+            "x": 241,
+            "y": -135,
+            "connections": [
+                {
+                    "a": 103,
+                    "b": 1,
+                    "node": "7a2e2ac4-ee80-48fa-ba1b-f5eb7cc348da"
+                },
+                {
+                    "a": 0,
+                    "b": 2,
+                    "node": "f1119e12-5582-44b7-99ae-4024bd5b5717"
+                }
+            ],
+            "precision": 0,
+            "preview": 0,
+            "previewDisabled": true,
+            "data": "{}"
+        },
+        {
+            "type": "Graphlit.FloatPropertyNode",
+            "guid": "2f41066c-850a-4f5a-b01e-2be287747596",
+            "x": -615,
+            "y": -80,
+            "connections": [],
+            "precision": 0,
+            "preview": 0,
+            "previewDisabled": true,
+            "data": "{\"_ref\":\"2b76b1e2-f151-4d21-bb7a-74d8f724dbc9\"}"
+        },
+        {
+            "type": "Graphlit.UVNode",
+            "guid": "2f4a002c-59d1-4967-b821-526a5c95c9c5",
+            "x": 309,
+            "y": 818,
+            "connections": [],
+            "precision": 1,
+            "preview": 0,
+            "previewDisabled": true,
+            "data": "{\"_uv\":0,\"_channels\":2}"
+        },
+        {
+            "type": "Graphlit.LerpNode",
+            "guid": "3034abbb-f00c-4adb-b6c3-c5871aa63a67",
+            "x": 760,
+            "y": 502,
+            "connections": [
+                {
+                    "a": 0,
+                    "b": 0,
+                    "node": "99fbf7e4-5758-4c0e-beed-50269b3556d1"
+                },
+                {
+                    "a": 1,
+                    "b": 1,
+                    "node": "ea4ae7db-f52f-46b8-8c39-bfbfa962dcde"
+                },
+                {
+                    "a": 0,
+                    "b": 2,
+                    "node": "4835a48a-e7f6-4fef-8d5d-6bec878674bd"
+                }
+            ],
+            "precision": 0,
+            "preview": 0,
+            "previewDisabled": true,
+            "data": ""
+        },
+        {
+            "type": "Graphlit.FloatNode",
+            "guid": "308a92fc-99d5-42f4-8b4f-778194e12e7f",
+            "x": -426,
+            "y": -125,
+            "connections": [],
+            "precision": 0,
+            "preview": 0,
+            "previewDisabled": true,
+            "data": "{\"_value\":0.0}"
+        },
+        {
+            "type": "Graphlit.UnlitTemplate",
+            "guid": "31a6de1d-7e74-41cb-b79d-921e8cbf1dc4",
+            "x": 1685,
+            "y": -72,
+            "connections": [
+                {
+                    "a": 3,
+                    "b": 0,
+                    "node": "2d3e1600-767a-4f59-8775-391a045c5669"
+                },
+                {
+                    "a": 0,
+                    "b": 3,
+                    "node": "caceaab9-ee7c-421c-b872-7b9280d20fdd"
+                },
+                {
+                    "a": 1,
+                    "b": 4,
+                    "node": "caceaab9-ee7c-421c-b872-7b9280d20fdd"
+                }
+            ],
+            "precision": 0,
+            "preview": 0,
+            "previewDisabled": false,
+            "data": "{\"forceNoShadowCasting\":false,\"defaultMode\":0,\"defaultCull\":2,\"terrainCompatible\":false,\"_customLighting\":true}"
+        },
+        {
+            "type": "Graphlit.CustomFunctionNode",
+            "guid": "3256d998-b8ec-4eee-84ce-20c89f39c345",
+            "x": -350,
+            "y": 667,
+            "connections": [],
+            "precision": 0,
+            "preview": 0,
+            "previewDisabled": true,
+            "data": "{\"_code\":\"void CustomFunction(float3 In, out float3 Out)\\n{\\n\\tOut = In;\\n}\",\"_file\":\"\",\"_shaderInclude\":{\"fileID\":10900000,\"guid\":\"9025e30cbf9112146a13240d95b1ab98\",\"type\":3},\"_useFile\":true}"
+        },
+        {
+            "type": "Graphlit.BranchNode",
+            "guid": "3443e8ea-37c5-468e-be62-282c117e51e7",
+            "x": 1157,
+            "y": 351,
+            "connections": [
+                {
+                    "a": 0,
+                    "b": 0,
+                    "node": "2c287358-6478-4724-82a0-0285574f47ac"
+                },
+                {
+                    "a": 3,
+                    "b": 1,
+                    "node": "03f8c2d2-3170-4e28-b288-11934d45f050"
+                }
+            ],
+            "precision": 0,
+            "preview": 0,
+            "previewDisabled": true,
+            "data": "{\"_dynamicBranch\":true}"
+        },
+        {
+            "type": "Graphlit.MultiplyNode",
+            "guid": "3831f770-e979-4091-b948-48ea94d51d18",
+            "x": -228,
+            "y": 101,
+            "connections": [
+                {
+                    "a": 0,
+                    "b": 0,
+                    "node": "55b6b0f9-ecbd-46a5-a724-dc5b35da0afd"
+                },
+                {
+                    "a": 3,
+                    "b": 1,
+                    "node": "60fab7be-41fa-4fcf-8d0b-4512bdb5ebc5"
+                }
+            ],
+            "precision": 0,
+            "preview": 0,
+            "previewDisabled": false,
+            "data": ""
+        },
+        {
+            "type": "Graphlit.ColorPropertyNode",
+            "guid": "38cf5725-a89c-4bbf-b2aa-0605d67b7f71",
+            "x": -462,
+            "y": 1606,
+            "connections": [],
+            "precision": 0,
+            "preview": 0,
+            "previewDisabled": true,
+            "data": "{\"_ref\":\"6dbcf349-554e-4ca3-af7e-d747b0e7793a\"}"
+        },
+        {
+            "type": "Graphlit.FetchVariableNode",
+            "guid": "3e2df4d2-d4b2-4ec1-89b3-c7dfe35e7eeb",
+            "x": 963,
+            "y": 3,
+            "connections": [
+                {
+                    "a": 2,
+                    "b": 0,
+                    "node": "c907d1b3-84c7-46d4-9c51-e80031239f81"
+                }
+            ],
+            "precision": 0,
+            "preview": 0,
+            "previewDisabled": true,
+            "data": "{\"_name\":\"albedo\"}"
+        },
+        {
+            "type": "Graphlit.MultiplyNode",
+            "guid": "3e343615-406e-4b05-b9a2-04ce7870e3f7",
+            "x": 845,
+            "y": 370,
+            "connections": [
+                {
+                    "a": 2,
+                    "b": 0,
+                    "node": "8afa1a15-c7ee-4135-a20a-749126b7dfe4"
+                },
+                {
+                    "a": 2,
+                    "b": 1,
+                    "node": "8c9f384e-299e-40bc-a5ec-72c42ef41799"
+                }
+            ],
+            "precision": 0,
+            "preview": 0,
+            "previewDisabled": true,
+            "data": ""
+        },
+        {
+            "type": "Graphlit.RegisterVariableNode",
+            "guid": "43c0f898-756e-4e4f-a191-bf08752cf3a7",
+            "x": 763,
+            "y": 1455,
+            "connections": [
+                {
+                    "a": 1,
+                    "b": 0,
+                    "node": "b3ffd124-4dbc-4dbf-a223-3ae8bbf4dfa5"
+                }
+            ],
+            "precision": 0,
+            "preview": 0,
+            "previewDisabled": true,
+            "data": "{\"_name\":\"diffuse\"}"
+        },
+        {
+            "type": "Graphlit.FloatPropertyNode",
+            "guid": "4835a48a-e7f6-4fef-8d5d-6bec878674bd",
+            "x": 619,
+            "y": 625,
+            "connections": [],
+            "precision": 0,
+            "preview": 0,
+            "previewDisabled": true,
+            "data": "{\"_ref\":\"c88db206-9052-4967-8baf-dc6dc7d41896\"}"
+        },
+        {
+            "type": "Graphlit.ColorPropertyNode",
+            "guid": "4d82454a-f565-47b5-a620-4173c6dade03",
+            "x": -422,
+            "y": -49,
+            "connections": [],
+            "precision": 0,
+            "preview": 0,
+            "previewDisabled": true,
+            "data": "{\"_ref\":\"1548a7da-baab-4aec-a3f3-ce81a480cde3\"}"
+        },
+        {
+            "type": "Graphlit.ColorPropertyNode",
+            "guid": "55b6b0f9-ecbd-46a5-a724-dc5b35da0afd",
+            "x": -353,
+            "y": 47,
+            "connections": [],
+            "precision": 0,
+            "preview": 0,
+            "previewDisabled": false,
+            "data": "{\"_ref\":\"e1ca94b3-4667-4599-958b-3255724b8029\"}"
+        },
+        {
+            "type": "Graphlit.NormalizeNode",
+            "guid": "5ae8bf1b-660a-4565-8970-73bf780025bd",
+            "x": 485,
+            "y": 62,
+            "connections": [
+                {
+                    "a": 0,
+                    "b": 0,
+                    "node": "cc16827c-2d9a-4444-a436-754f1b3074f0"
+                }
+            ],
+            "precision": 0,
+            "preview": 0,
+            "previewDisabled": true,
+            "data": ""
+        },
+        {
+            "type": "Graphlit.FloatNode",
+            "guid": "5e9867ad-6198-4dff-a235-df6a070541ab",
+            "x": 661,
+            "y": 468,
+            "connections": [],
+            "precision": 0,
+            "preview": 0,
+            "previewDisabled": true,
+            "data": "{\"_value\":0.5}"
+        },
+        {
+            "type": "Graphlit.SampleTexture2DNode",
+            "guid": "60fab7be-41fa-4fcf-8d0b-4512bdb5ebc5",
+            "x": -449,
+            "y": 174,
+            "connections": [
+                {
+                    "a": 0,
+                    "b": 1,
+                    "node": "d9970745-7840-4628-807a-769940ca05ff"
+                },
+                {
+                    "a": 102,
+                    "b": 0,
+                    "node": "85d88fea-e2ba-483e-afb0-ba6139ee1653"
+                }
+            ],
+            "precision": 0,
+            "preview": 0,
+            "previewDisabled": false,
+            "data": "{\"autoKeyword\":false}"
+        },
+        {
+            "type": "Graphlit.MultiplyNode",
+            "guid": "61a295b2-3a15-4b3f-88ab-db89590f5160",
+            "x": 856,
+            "y": 100,
+            "connections": [
+                {
+                    "a": 100,
+                    "b": 0,
+                    "node": "cedf3c51-d999-4133-ba62-4553338dcd49"
+                },
+                {
+                    "a": 0,
+                    "b": 1,
+                    "node": "62135e72-5e37-4ff1-817a-f1c3c9cd0d37"
+                }
+            ],
+            "precision": 0,
+            "preview": 0,
+            "previewDisabled": true,
+            "data": ""
+        },
+        {
+            "type": "Graphlit.FloatPropertyNode",
+            "guid": "62135e72-5e37-4ff1-817a-f1c3c9cd0d37",
+            "x": 755,
+            "y": 178,
+            "connections": [],
+            "precision": 0,
+            "preview": 0,
+            "previewDisabled": true,
+            "data": "{\"_ref\":\"bef25afd-3090-4109-ab02-57b80d27cd4f\"}"
+        },
+        {
+            "type": "Graphlit.Texture2DPropertyNode",
+            "guid": "66e5ebe8-0682-42b1-bb06-ea693a92f42f",
+            "x": 390,
+            "y": 596,
+            "connections": [],
+            "precision": 1,
+            "preview": 0,
+            "previewDisabled": true,
+            "data": "{\"_ref\":\"7897a657-a77c-4ff7-a5b9-0009b274a459\"}"
+        },
+        {
+            "type": "Graphlit.FloatPropertyNode",
+            "guid": "6ba81279-ab96-4ab4-8c44-7100abac8148",
+            "x": -42,
+            "y": 1889,
+            "connections": [],
+            "precision": 0,
+            "preview": 0,
+            "previewDisabled": true,
+            "data": "{\"_ref\":\"55ae5405-d47f-43ba-91b8-e78c73e9591f\"}"
+        },
+        {
+            "type": "Graphlit.ColorPropertyNode",
+            "guid": "70009cf3-cc06-49c7-adb1-802930123d76",
+            "x": -37,
+            "y": 1825,
+            "connections": [],
+            "precision": 0,
+            "preview": 0,
+            "previewDisabled": true,
+            "data": "{\"_ref\":\"0ea8ff37-6ac1-48dd-86dd-56dc1248c170\"}"
+        },
+        {
+            "type": "Graphlit.MultiplyNode",
+            "guid": "702b1d2b-a3b7-47f1-90f7-261374d21c76",
+            "x": -339,
+            "y": 1394,
+            "connections": [
+                {
+                    "a": 0,
+                    "b": 0,
+                    "node": "f5d4e16f-58c1-4333-a029-aa5bff065f50"
+                },
+                {
+                    "a": 4,
+                    "b": 1,
+                    "node": "b1c99450-2100-4bdb-bfab-d69ea113287f"
+                }
+            ],
+            "precision": 0,
+            "preview": 0,
+            "previewDisabled": true,
+            "data": ""
+        },
+        {
+            "type": "Graphlit.CustomFunctionNode",
+            "guid": "7066a09d-9040-4977-a9c0-21a7dc405c4d",
+            "x": -208,
+            "y": 1183,
+            "connections": [
+                {
+                    "a": 0,
+                    "b": 12,
+                    "node": "7d56c0f3-ee50-42cc-9e0d-197f79161b2e"
+                }
+            ],
+            "precision": 0,
+            "preview": 0,
+            "previewDisabled": true,
+            "data": "{\"_code\":\"void CustomFunction(float3 In, out float3 Out)\\n{\\n  Out = In;\\n}\",\"_file\":\"10900000|0a82b6bc76dc7334aaaf01a5783e3a91\",\"_shaderInclude\":{\"instanceID\":0},\"_useFile\":true}"
+        },
+        {
+            "type": "Graphlit.LerpNode",
+            "guid": "76eee13c-1763-48cd-a214-bae579ce95d0",
+            "x": -886,
+            "y": 1474,
+            "connections": [
+                {
+                    "a": 0,
+                    "b": 0,
+                    "node": "bbe76369-2e70-48cb-9560-9d5ebc57b20b"
+                },
+                {
+                    "a": 1,
+                    "b": 1,
+                    "node": "15d1285e-f392-4bcf-8058-8dff5328ccd1"
+                },
+                {
+                    "a": 0,
+                    "b": 2,
+                    "node": "e9c4e744-b144-4b58-9986-1fc60266c6c2"
+                }
+            ],
+            "precision": 0,
+            "preview": 0,
+            "previewDisabled": true,
+            "data": ""
+        },
+        {
+            "type": "Graphlit.CustomFunctionNode",
+            "guid": "7a2e2ac4-ee80-48fa-ba1b-f5eb7cc348da",
+            "x": -196,
+            "y": -231,
+            "connections": [
+                {
+                    "a": 3,
+                    "b": 4,
+                    "node": "7f965ea5-a895-46fc-9cc2-6044136c6812"
+                }
+            ],
+            "precision": 0,
+            "preview": 0,
+            "previewDisabled": true,
+            "data": "{\"_code\":\"void CustomFunction(float3 In, out float3 Out)\\n{\\n\\tOut = In;\\n}\",\"_file\":\"\",\"_shaderInclude\":{\"fileID\":10900000,\"guid\":\"71d155ff5380e6942810d80d67172caf\",\"type\":3},\"_useFile\":true}"
+        },
+        {
+            "type": "Graphlit.BooleanPropertyNode",
+            "guid": "7d56c0f3-ee50-42cc-9e0d-197f79161b2e",
+            "x": -489,
+            "y": 1279,
+            "connections": [],
+            "precision": 0,
+            "preview": 0,
+            "previewDisabled": true,
+            "data": "{\"_ref\":\"bca7963c-e734-49b3-9d8c-0b840b2c1735\"}"
+        },
+        {
+            "type": "Graphlit.BranchNode",
+            "guid": "7f965ea5-a895-46fc-9cc2-6044136c6812",
+            "x": -369,
+            "y": -286,
+            "connections": [
+                {
+                    "a": 0,
+                    "b": 0,
+                    "node": "203563b7-2c6b-4bad-aa03-fba3ed5e364b"
+                },
+                {
+                    "a": 2,
+                    "b": 1,
+                    "node": "ae6f40eb-28d6-443c-94b8-ee73acaf6ca9"
+                },
+                {
+                    "a": 0,
+                    "b": 2,
+                    "node": "308a92fc-99d5-42f4-8b4f-778194e12e7f"
+                }
+            ],
+            "precision": 0,
+            "preview": 0,
+            "previewDisabled": true,
+            "data": "{\"_dynamicBranch\":false}"
+        },
+        {
+            "type": "Graphlit.SwizzleNode",
+            "guid": "81e5dc01-a582-4b04-ad6e-7578ddaf5032",
+            "x": -73,
+            "y": 211,
+            "connections": [
+                {
+                    "a": 2,
+                    "b": 0,
+                    "node": "3831f770-e979-4091-b948-48ea94d51d18"
+                }
+            ],
+            "precision": 0,
+            "preview": 0,
+            "previewDisabled": true,
+            "data": "{\"swizzle\":\"a\"}"
+        },
+        {
+            "type": "Graphlit.SampleTexture2DNode",
+            "guid": "83ea4f3f-f4fc-409b-b0cc-328f951580f1",
+            "x": 97,
+            "y": 656,
+            "connections": [
+                {
+                    "a": 0,
+                    "b": 1,
+                    "node": "02c89cad-e9ee-4421-a68d-33d0b618c4e3"
+                },
+                {
+                    "a": 102,
+                    "b": 0,
+                    "node": "3256d998-b8ec-4eee-84ce-20c89f39c345"
+                }
+            ],
+            "precision": 0,
+            "preview": 0,
+            "previewDisabled": true,
+            "data": "{\"autoKeyword\":false}"
+        },
+        {
+            "type": "Graphlit.SplitNode",
+            "guid": "8543ef4f-f192-4dcf-b642-aeda5cdb1964",
+            "x": -789,
+            "y": 1474,
+            "connections": [
+                {
+                    "a": 3,
+                    "b": 4,
+                    "node": "76eee13c-1763-48cd-a214-bae579ce95d0"
+                }
+            ],
+            "precision": 0,
+            "preview": 0,
+            "previewDisabled": true,
+            "data": ""
+        },
+        {
+            "type": "Graphlit.CustomFunctionNode",
+            "guid": "85d88fea-e2ba-483e-afb0-ba6139ee1653",
+            "x": -628,
+            "y": 235,
+            "connections": [
+                {
+                    "a": 2,
+                    "b": 1,
+                    "node": "d9970745-7840-4628-807a-769940ca05ff"
+                }
+            ],
+            "precision": 0,
+            "preview": 0,
+            "previewDisabled": true,
+            "data": "{\"_code\":\"void CustomFunction(float3 In, out float3 Out)\\n{\\n\\tOut = In;\\n}\",\"_file\":\"\",\"_shaderInclude\":{\"fileID\":10900000,\"guid\":\"66a03437d6d37e44c9d754713b85ddf1\",\"type\":3},\"_useFile\":true}"
+        },
+        {
+            "type": "Graphlit.FloatPropertyNode",
+            "guid": "896f1873-cc63-4522-97fc-18cc79f3a1f9",
+            "x": 366,
+            "y": 149,
+            "connections": [],
+            "precision": 0,
+            "preview": 0,
+            "previewDisabled": true,
+            "data": "{\"_ref\":\"3d506547-4057-489c-b7bc-125ec05f19ae\"}"
+        },
+        {
+            "type": "Graphlit.MultiplyNode",
+            "guid": "8afa1a15-c7ee-4135-a20a-749126b7dfe4",
+            "x": 665,
+            "y": 370,
+            "connections": [
+                {
+                    "a": 102,
+                    "b": 0,
+                    "node": "f061b2d6-61db-4c7a-acc5-703b4bef8f7b"
+                },
+                {
+                    "a": 0,
+                    "b": 1,
+                    "node": "b08350b5-3580-4122-b943-0a1ad5bac19b"
+                }
+            ],
+            "precision": 0,
+            "preview": 0,
+            "previewDisabled": true,
+            "data": ""
+        },
+        {
+            "type": "Graphlit.Texture2DPropertyNode",
+            "guid": "8be339b5-f634-48bd-82d0-aed661015582",
+            "x": -895,
+            "y": -410,
+            "connections": [],
+            "precision": 1,
+            "preview": 0,
+            "previewDisabled": true,
+            "data": "{\"_ref\":\"41fcb047-6959-4c9f-831f-be54cf50c861\"}"
+        },
+        {
+            "type": "Graphlit.MultiplyNode",
+            "guid": "8c9f384e-299e-40bc-a5ec-72c42ef41799",
+            "x": 857,
+            "y": 540,
+            "connections": [
+                {
+                    "a": 3,
+                    "b": 0,
+                    "node": "3034abbb-f00c-4adb-b6c3-c5871aa63a67"
+                },
+                {
+                    "a": 2,
+                    "b": 1,
+                    "node": "f60a9dee-fb3b-402b-9b29-1a41489f7323"
+                }
+            ],
+            "precision": 0,
+            "preview": 0,
+            "previewDisabled": true,
+            "data": ""
+        },
+        {
+            "type": "Graphlit.MultiplyNode",
+            "guid": "8d377080-f1ac-480a-8beb-6a0663c13db6",
+            "x": -327,
+            "y": 1606,
+            "connections": [
+                {
+                    "a": 0,
+                    "b": 0,
+                    "node": "38cf5725-a89c-4bbf-b2aa-0605d67b7f71"
+                },
+                {
+                    "a": 4,
+                    "b": 1,
+                    "node": "b1c99450-2100-4bdb-bfab-d69ea113287f"
+                }
+            ],
+            "precision": 0,
+            "preview": 0,
+            "previewDisabled": true,
+            "data": ""
+        },
+        {
+            "type": "Graphlit.BooleanPropertyNode",
+            "guid": "8f65d142-631e-4608-9d8d-4eb9e8780492",
+            "x": 18,
+            "y": 503,
+            "connections": [],
+            "precision": 0,
+            "preview": 0,
+            "previewDisabled": true,
+            "data": "{\"_ref\":\"5a8a7a23-9ff3-4c25-bab9-6139ffe2448c\"}"
+        },
+        {
+            "type": "Graphlit.LerpNode",
+            "guid": "91a92a55-dba8-42e4-85d9-1726d3d48d2e",
+            "x": 1141,
+            "y": 53,
+            "connections": [
+                {
+                    "a": 1,
+                    "b": 0,
+                    "node": "3e2df4d2-d4b2-4ec1-89b3-c7dfe35e7eeb"
+                },
+                {
+                    "a": 0,
+                    "b": 1,
+                    "node": "20ba2dcf-e878-4c26-b61a-75ee7e007cbf"
+                },
+                {
+                    "a": 3,
+                    "b": 2,
+                    "node": "277de2f4-241e-47b1-a59c-197a07af2bd5"
+                }
+            ],
+            "precision": 0,
+            "preview": 0,
+            "previewDisabled": true,
+            "data": ""
+        },
+        {
+            "type": "Graphlit.FloatNode",
+            "guid": "99fbf7e4-5758-4c0e-beed-50269b3556d1",
+            "x": 589,
+            "y": 509,
+            "connections": [],
+            "precision": 0,
+            "preview": 0,
+            "previewDisabled": true,
+            "data": "{\"_value\":1.0}"
+        },
+        {
+            "type": "Graphlit.RegisterVariableNode",
+            "guid": "9a17d850-8fec-4b2a-98a2-22bcc0e3a997",
+            "x": 171,
+            "y": 108,
+            "connections": [
+                {
+                    "a": 2,
+                    "b": 0,
+                    "node": "c907d1b3-84c7-46d4-9c51-e80031239f81"
+                }
+            ],
+            "precision": 0,
+            "preview": 0,
+            "previewDisabled": true,
+            "data": "{\"_name\":\"albedo\"}"
+        },
+        {
+            "type": "Graphlit.FloatNode",
+            "guid": "ac287186-98b8-4f0a-bf55-bf1322de2f65",
+            "x": 325,
+            "y": 271,
+            "connections": [],
+            "precision": 0,
+            "preview": 0,
+            "previewDisabled": true,
+            "data": "{\"_value\":0.0}"
+        },
+        {
+            "type": "Graphlit.FloatPropertyNode",
+            "guid": "ae19ad00-7dd5-411d-b7cb-7062d02612c1",
+            "x": -199,
+            "y": 1455,
+            "connections": [],
+            "precision": 0,
+            "preview": 0,
+            "previewDisabled": true,
+            "data": "{\"_ref\":\"f0d53a4e-4974-4670-b10a-c291dfcc542c\"}"
+        },
+        {
+            "type": "Graphlit.MultiplyNode",
+            "guid": "ae6f40eb-28d6-443c-94b8-ee73acaf6ca9",
+            "x": -531,
+            "y": -261,
+            "connections": [
+                {
+                    "a": 4,
+                    "b": 0,
+                    "node": "ea27965a-2501-4626-9349-887fc48c1f0c"
+                },
+                {
+                    "a": 0,
+                    "b": 1,
+                    "node": "2f41066c-850a-4f5a-b01e-2be287747596"
+                }
+            ],
+            "precision": 0,
+            "preview": 0,
+            "previewDisabled": true,
+            "data": ""
+        },
+        {
+            "type": "Graphlit.FetchVariableNode",
+            "guid": "b0076562-11b6-4bc9-9f66-35585f13fd9b",
+            "x": 1124,
+            "y": 488,
+            "connections": [
+                {
+                    "a": 1,
+                    "b": 0,
+                    "node": "b3ffd124-4dbc-4dbf-a223-3ae8bbf4dfa5"
+                }
+            ],
+            "precision": 0,
+            "preview": 0,
+            "previewDisabled": true,
+            "data": "{\"_name\":\"diffuse\"}"
+        },
+        {
+            "type": "Graphlit.SliderConstantNode",
+            "guid": "b08350b5-3580-4122-b943-0a1ad5bac19b",
+            "x": 423,
+            "y": 395,
+            "connections": [],
+            "precision": 0,
+            "preview": 0,
+            "previewDisabled": true,
+            "data": "{\"_value\":4.0,\"_min\":0.0,\"_max\":20.0}"
+        },
+        {
+            "type": "Graphlit.AppendNode",
+            "guid": "b1c99450-2100-4bdb-bfab-d69ea113287f",
+            "x": -676,
+            "y": 1480,
+            "connections": [
+                {
+                    "a": 0,
+                    "b": 0,
+                    "node": "8543ef4f-f192-4dcf-b642-aeda5cdb1964"
+                },
+                {
+                    "a": 1,
+                    "b": 1,
+                    "node": "8543ef4f-f192-4dcf-b642-aeda5cdb1964"
+                },
+                {
+                    "a": 2,
+                    "b": 2,
+                    "node": "8543ef4f-f192-4dcf-b642-aeda5cdb1964"
+                },
+                {
+                    "a": 0,
+                    "b": 3,
+                    "node": "09eac434-e4ca-40af-b236-c78cc86a722e"
+                }
+            ],
+            "precision": 0,
+            "preview": 0,
+            "previewDisabled": true,
+            "data": ""
+        },
+        {
+            "type": "Graphlit.PreviewNode",
+            "guid": "b3ffd124-4dbc-4dbf-a223-3ae8bbf4dfa5",
+            "x": 560,
+            "y": 1505,
+            "connections": [
+                {
+                    "a": 100,
+                    "b": 0,
+                    "node": "03b4cff7-f807-4960-a0a8-60837a8ddbf3"
+                }
+            ],
+            "precision": 0,
+            "preview": 2,
+            "previewDisabled": false,
+            "data": "{}"
+        },
+        {
+            "type": "Graphlit.ViewDirectionNode",
+            "guid": "b652b14f-50ce-4ccd-92ad-780209ee5236",
+            "x": 361,
+            "y": -9,
+            "connections": [],
+            "precision": 0,
+            "preview": 2,
+            "previewDisabled": true,
+            "data": "{\"_space\":1}"
+        },
+        {
+            "type": "Graphlit.FloatPropertyNode",
+            "guid": "bb0eb7d0-0749-4b46-aa44-a41e809e0567",
+            "x": -155,
+            "y": 1758,
+            "connections": [],
+            "precision": 0,
+            "preview": 0,
+            "previewDisabled": true,
+            "data": "{\"_ref\":\"2c0a29d5-6aac-4416-9086-ee1f4d7d004d\"}"
+        },
+        {
+            "type": "Graphlit.FloatNode",
+            "guid": "bbe76369-2e70-48cb-9560-9d5ebc57b20b",
+            "x": -994,
+            "y": 1410,
+            "connections": [],
+            "precision": 0,
+            "preview": 0,
+            "previewDisabled": true,
+            "data": "{\"_value\":1.0}"
+        },
+        {
+            "type": "Graphlit.FloatPropertyNode",
+            "guid": "be53a036-3509-4c40-a964-96daf3ef8e4d",
+            "x": -155,
+            "y": 1689,
+            "connections": [],
+            "precision": 0,
+            "preview": 0,
+            "previewDisabled": true,
+            "data": "{\"_ref\":\"3a12811e-32b3-4559-982a-dd53b07f0512\"}"
+        },
+        {
+            "type": "Graphlit.SampleTexture2DNode",
+            "guid": "c64a51db-c7e6-4f7b-a40c-65138f2045d5",
+            "x": -216,
+            "y": 369,
+            "connections": [
+                {
+                    "a": 0,
+                    "b": 1,
+                    "node": "ef398c4e-4904-4175-a1e4-5db3292e140d"
+                }
+            ],
+            "precision": 0,
+            "preview": 0,
+            "previewDisabled": true,
+            "data": "{\"autoKeyword\":false}"
+        },
+        {
+            "type": "Graphlit.FloatNode",
+            "guid": "c729371b-1191-4917-a132-f7a06d158388",
+            "x": 884,
+            "y": 222,
+            "connections": [],
+            "precision": 0,
+            "preview": 0,
+            "previewDisabled": true,
+            "data": "{\"_value\":0.0}"
+        },
+        {
+            "type": "Graphlit.AddNode",
+            "guid": "c907d1b3-84c7-46d4-9c51-e80031239f81",
+            "x": 65,
+            "y": 95,
+            "connections": [
+                {
+                    "a": 3,
+                    "b": 0,
+                    "node": "e5dce6e2-d67d-4579-a965-2d091c4d8a25"
+                },
+                {
+                    "a": 3,
+                    "b": 1,
+                    "node": "0856ce33-64e4-405a-a9b4-d2dbc9b72e16"
+                }
+            ],
+            "precision": 0,
+            "preview": 0,
+            "previewDisabled": true,
+            "data": ""
+        },
+        {
+            "type": "Graphlit.BlendFinalColorNode",
+            "guid": "caceaab9-ee7c-421c-b872-7b9280d20fdd",
+            "x": 1451,
+            "y": 295,
+            "connections": [
+                {
+                    "a": 3,
+                    "b": 5,
+                    "node": "91a92a55-dba8-42e4-85d9-1726d3d48d2e"
+                },
+                {
+                    "a": 2,
+                    "b": 8,
+                    "node": "e2f2cf06-0ebb-482a-9458-079f67c22a75"
+                },
+                {
+                    "a": 3,
+                    "b": 4,
+                    "node": "3443e8ea-37c5-468e-be62-282c117e51e7"
+                },
+                {
+                    "a": 1,
+                    "b": 2,
+                    "node": "b0076562-11b6-4bc9-9f66-35585f13fd9b"
+                }
+            ],
+            "precision": 0,
+            "preview": 0,
+            "previewDisabled": true,
+            "data": ""
+        },
+        {
+            "type": "Graphlit.FloatPropertyNode",
+            "guid": "cb830d7c-805a-493f-a573-3a5784b7198e",
+            "x": -199,
+            "y": 1529,
+            "connections": [],
+            "precision": 0,
+            "preview": 0,
+            "previewDisabled": true,
+            "data": "{\"_ref\":\"9b321213-aabc-4028-b355-10559e8458ec\"}"
+        },
+        {
+            "type": "Graphlit.NormalNode",
+            "guid": "cc16827c-2d9a-4444-a436-754f1b3074f0",
+            "x": 365,
+            "y": 66,
+            "connections": [],
+            "precision": 0,
+            "preview": 2,
+            "previewDisabled": true,
+            "data": "{\"_space\":1}"
+        },
+        {
+            "type": "Graphlit.CustomFunctionNode",
+            "guid": "cedf3c51-d999-4133-ba62-4553338dcd49",
+            "x": 573,
+            "y": 38,
+            "connections": [
+                {
+                    "a": 1,
+                    "b": 1,
+                    "node": "113b7f98-84b3-4259-9a2f-e84802dcfdc9"
+                },
+                {
+                    "a": 1,
+                    "b": 2,
+                    "node": "5ae8bf1b-660a-4565-8970-73bf780025bd"
+                },
+                {
+                    "a": 0,
+                    "b": 3,
+                    "node": "896f1873-cc63-4522-97fc-18cc79f3a1f9"
+                }
+            ],
+            "precision": 0,
+            "preview": 0,
+            "previewDisabled": true,
+            "data": "{\"_code\":\"void CustomFunction(float3 In, out float3 Out)\\n{\\n\\tOut = In;\\n}\",\"_file\":\"\",\"_shaderInclude\":{\"fileID\":10900000,\"guid\":\"7b03b1d52e12ad94da2dd624cb971348\",\"type\":3},\"_useFile\":true}"
+        },
+        {
+            "type": "Graphlit.Texture2DPropertyNode",
+            "guid": "d0b470b4-8adb-4ea0-b707-28a2a2f2f058",
+            "x": 846,
+            "y": 706,
+            "connections": [],
+            "precision": 1,
+            "preview": 0,
+            "previewDisabled": true,
+            "data": "{\"_ref\":\"6389873f-8ac5-4dfa-9aa9-de308470bae4\"}"
+        },
+        {
+            "type": "Graphlit.Texture2DPropertyNode",
+            "guid": "d9970745-7840-4628-807a-769940ca05ff",
+            "x": -765,
+            "y": 170,
+            "connections": [],
+            "precision": 1,
+            "preview": 0,
+            "previewDisabled": false,
+            "data": "{\"_ref\":\"1def5047-ee96-4414-98df-73a3507eaedd\"}"
+        },
+        {
+            "type": "Graphlit.MultiplyNode",
+            "guid": "e2f2cf06-0ebb-482a-9458-079f67c22a75",
+            "x": 18,
+            "y": 235,
+            "connections": [
+                {
+                    "a": 1,
+                    "b": 0,
+                    "node": "81e5dc01-a582-4b04-ad6e-7578ddaf5032"
+                },
+                {
+                    "a": 5,
+                    "b": 1,
+                    "node": "c64a51db-c7e6-4f7b-a40c-65138f2045d5"
+                }
+            ],
+            "precision": 0,
+            "preview": 0,
+            "previewDisabled": true,
+            "data": ""
+        },
+        {
+            "type": "Graphlit.OutlinePassBranchNode",
+            "guid": "e5dce6e2-d67d-4579-a965-2d091c4d8a25",
+            "x": -79,
+            "y": 9,
+            "connections": [
+                {
+                    "a": 0,
+                    "b": 1,
+                    "node": "4d82454a-f565-47b5-a620-4173c6dade03"
+                },
+                {
+                    "a": 2,
+                    "b": 2,
+                    "node": "3831f770-e979-4091-b948-48ea94d51d18"
+                }
+            ],
+            "precision": 0,
+            "preview": 0,
+            "previewDisabled": true,
+            "data": "{}"
+        },
+        {
+            "type": "Graphlit.FloatPropertyNode",
+            "guid": "e9c4e744-b144-4b58-9986-1fc60266c6c2",
+            "x": -994,
+            "y": 1554,
+            "connections": [],
+            "precision": 0,
+            "preview": 0,
+            "previewDisabled": true,
+            "data": "{\"_ref\":\"4c8eaa25-a004-468c-badc-e237b0dd38a2\"}"
+        },
+        {
+            "type": "Graphlit.SampleTexture2DLodNode",
+            "guid": "ea27965a-2501-4626-9349-887fc48c1f0c",
+            "x": -745,
+            "y": -410,
+            "connections": [
+                {
+                    "a": 0,
+                    "b": 1,
+                    "node": "8be339b5-f634-48bd-82d0-aed661015582"
+                }
+            ],
+            "precision": 0,
+            "preview": 0,
+            "previewDisabled": true,
+            "data": "{\"autoKeyword\":false}"
+        },
+        {
+            "type": "Graphlit.FetchVariableNode",
+            "guid": "ea4ae7db-f52f-46b8-8c39-bfbfa962dcde",
+            "x": 532,
+            "y": 565,
+            "connections": [
+                {
+                    "a": 2,
+                    "b": 0,
+                    "node": "c907d1b3-84c7-46d4-9c51-e80031239f81"
+                }
+            ],
+            "precision": 0,
+            "preview": 0,
+            "previewDisabled": true,
+            "data": "{\"_name\":\"albedo\"}"
+        },
+        {
+            "type": "Graphlit.Texture2DPropertyNode",
+            "guid": "ef398c4e-4904-4175-a1e4-5db3292e140d",
+            "x": -330,
+            "y": 369,
+            "connections": [],
+            "precision": 1,
+            "preview": 0,
+            "previewDisabled": true,
+            "data": "{\"_ref\":\"1c37b385-c1af-415f-b96e-13f36ffb0f6f\"}"
+        },
+        {
+            "type": "Graphlit.FloatNode",
+            "guid": "f01919cc-f6e5-4a95-a9de-6a492e275460",
+            "x": 967,
+            "y": 264,
+            "connections": [],
+            "precision": 0,
+            "preview": 0,
+            "previewDisabled": true,
+            "data": "{\"_value\":0.6000000238418579}"
+        },
+        {
+            "type": "Graphlit.CustomFunctionNode",
+            "guid": "f061b2d6-61db-4c7a-acc5-703b4bef8f7b",
+            "x": 428,
+            "y": 309,
+            "connections": [
+                {
+                    "a": 0,
+                    "b": 0,
+                    "node": "ac287186-98b8-4f0a-bf55-bf1322de2f65"
+                },
+                {
+                    "a": 0,
+                    "b": 1,
+                    "node": "21bc6757-edfe-49af-9daa-53527ccfe074"
+                }
+            ],
+            "precision": 0,
+            "preview": 0,
+            "previewDisabled": true,
+            "data": "{\"_code\":\"void CustomFunction(float3 In, out float3 Out)\\n{\\n\\tOut = In;\\n}\",\"_file\":\"\",\"_shaderInclude\":{\"fileID\":10900000,\"guid\":\"de8c54b7f83380a4eb60983ef7f5e63c\",\"type\":3},\"_useFile\":true}"
+        },
+        {
+            "type": "Graphlit.PositionNode",
+            "guid": "f1119e12-5582-44b7-99ae-4024bd5b5717",
+            "x": 51,
+            "y": -49,
+            "connections": [],
+            "precision": 0,
+            "preview": 2,
+            "previewDisabled": true,
+            "data": "{\"_space\":1}"
+        },
+        {
+            "type": "Graphlit.ColorPropertyNode",
+            "guid": "f5d4e16f-58c1-4333-a029-aa5bff065f50",
+            "x": -478,
+            "y": 1394,
+            "connections": [],
+            "precision": 0,
+            "preview": 0,
+            "previewDisabled": true,
+            "data": "{\"_ref\":\"06151f0b-8baf-42a2-8d6d-73bc34fb43ba\"}"
+        },
+        {
+            "type": "Graphlit.SampleTexture2DNode",
+            "guid": "f60a9dee-fb3b-402b-9b29-1a41489f7323",
+            "x": 612,
+            "y": 743,
+            "connections": [
+                {
+                    "a": 0,
+                    "b": 1,
+                    "node": "66e5ebe8-0682-42b1-bb06-ea693a92f42f"
+                }
+            ],
+            "precision": 0,
+            "preview": 0,
+            "previewDisabled": true,
+            "data": "{\"autoKeyword\":false}"
+        }
+    ],
+    "groups": [
+        {
+            "x": -1091,
+            "y": 1124,
+            "title": "Lighting",
+            "elements": [
+                "03b4cff7-f807-4960-a0a8-60837a8ddbf3",
+                "05559c03-8aec-49d4-84bd-a6376e824df5",
+                "09eac434-e4ca-40af-b236-c78cc86a722e",
+                "15d1285e-f392-4bcf-8058-8dff5328ccd1",
+                "38cf5725-a89c-4bbf-b2aa-0605d67b7f71",
+                "43c0f898-756e-4e4f-a191-bf08752cf3a7",
+                "6ba81279-ab96-4ab4-8c44-7100abac8148",
+                "70009cf3-cc06-49c7-adb1-802930123d76",
+                "702b1d2b-a3b7-47f1-90f7-261374d21c76",
+                "7066a09d-9040-4977-a9c0-21a7dc405c4d",
+                "76eee13c-1763-48cd-a214-bae579ce95d0",
+                "7d56c0f3-ee50-42cc-9e0d-197f79161b2e",
+                "8543ef4f-f192-4dcf-b642-aeda5cdb1964",
+                "8d377080-f1ac-480a-8beb-6a0663c13db6",
+                "ae19ad00-7dd5-411d-b7cb-7062d02612c1",
+                "b1c99450-2100-4bdb-bfab-d69ea113287f",
+                "b3ffd124-4dbc-4dbf-a223-3ae8bbf4dfa5",
+                "bb0eb7d0-0749-4b46-aa44-a41e809e0567",
+                "bbe76369-2e70-48cb-9560-9d5ebc57b20b",
+                "be53a036-3509-4c40-a964-96daf3ef8e4d",
+                "cb830d7c-805a-493f-a573-3a5784b7198e",
+                "e9c4e744-b144-4b58-9986-1fc60266c6c2",
+                "f5d4e16f-58c1-4333-a029-aa5bff065f50"
+            ]
+        }
+    ]
+}
