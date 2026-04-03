@@ -387,6 +387,60 @@
                 "keywordPassFlags": -1
             },
             {
+                "guid": "31c7eca6-4320-4f77-bc6a-dd3a46ed05d9",
+                "referenceName": "_MinLight",
+                "displayName": "Min Light",
+                "type": 1,
+                "customAttributes": "[Folder(Lighting)]",
+                "defaultAttributes": 0,
+                "rangeX": 0.0,
+                "rangeY": 1.0,
+                "_value": "",
+                "_autoKeywordName": "",
+                "_defaultTexture": "",
+                "_defaultTextureObject": {
+                    "instanceID": 0
+                },
+                "declaration": 0,
+                "keywordPassFlags": -1
+            },
+            {
+                "guid": "05a36fb9-09a5-4568-840b-49afa6686839",
+                "referenceName": "_MaxLight",
+                "displayName": "Max Light",
+                "type": 1,
+                "customAttributes": "[Folder(Lighting)]",
+                "defaultAttributes": 0,
+                "rangeX": 0.0,
+                "rangeY": 1.0,
+                "_value": "1",
+                "_autoKeywordName": "",
+                "_defaultTexture": "",
+                "_defaultTextureObject": {
+                    "instanceID": 0
+                },
+                "declaration": 0,
+                "keywordPassFlags": -1
+            },
+            {
+                "guid": "1d0627f2-7cae-4d61-ac79-659e08f2fac6",
+                "referenceName": "_MonochromeLight",
+                "displayName": "Monochrome Light",
+                "type": 1,
+                "customAttributes": "[Folder(Lighting)]",
+                "defaultAttributes": 0,
+                "rangeX": 0.0,
+                "rangeY": 1.0,
+                "_value": "",
+                "_autoKeywordName": "",
+                "_defaultTexture": "",
+                "_defaultTextureObject": {
+                    "instanceID": 0
+                },
+                "declaration": 0,
+                "keywordPassFlags": -1
+            },
+            {
                 "guid": "bef25afd-3090-4109-ab02-57b80d27cd4f",
                 "referenceName": "_RimPower",
                 "displayName": "Rim Power",
@@ -504,24 +558,6 @@
                 "rangeX": 0.0,
                 "rangeY": 0.0,
                 "_value": "(1.00, 0.65, 0.65, 1.00)",
-                "_autoKeywordName": "",
-                "_defaultTexture": "",
-                "_defaultTextureObject": {
-                    "instanceID": 0
-                },
-                "declaration": 0,
-                "keywordPassFlags": -1
-            },
-            {
-                "guid": "a0bf2262-61ab-4d00-a724-829206816801",
-                "referenceName": "_OutlineUnlit",
-                "displayName": "Outline Unlit",
-                "type": 1,
-                "customAttributes": "[Folder(Outline)]\n",
-                "defaultAttributes": 0,
-                "rangeX": 0.0,
-                "rangeY": 1.0,
-                "_value": "",
                 "_autoKeywordName": "",
                 "_defaultTexture": "",
                 "_defaultTextureObject": {
@@ -694,15 +730,15 @@
             "data": "{\"_ref\":\"2f675410-ba97-4ce0-aa12-d3aa3cd8bead\"}"
         },
         {
-            "type": "Graphlit.FloatNode",
-            "guid": "0a74c8d3-b2b0-408c-90ba-96115033d9da",
-            "x": -703,
-            "y": 1303,
+            "type": "Graphlit.FloatPropertyNode",
+            "guid": "0a0b2077-bec6-40ff-93f0-7f00e8075f88",
+            "x": -521,
+            "y": 1183,
             "connections": [],
             "precision": 0,
             "preview": 0,
             "previewDisabled": true,
-            "data": "{\"_value\":0.0}"
+            "data": "{\"_ref\":\"1d0627f2-7cae-4d61-ac79-659e08f2fac6\"}"
         },
         {
             "type": "Graphlit.SampleTexture2DNode",
@@ -798,28 +834,6 @@
             "preview": 0,
             "previewDisabled": true,
             "data": "{\"_code\":\"void CustomFunction(float3 In, out float3 Out)\\n{\\n\\tOut = In;\\n}\",\"_file\":\"\",\"_shaderInclude\":{\"fileID\":10900000,\"guid\":\"66a03437d6d37e44c9d754713b85ddf1\",\"type\":3},\"_useFile\":true}"
-        },
-        {
-            "type": "Graphlit.OutlinePassBranchNode",
-            "guid": "26d1b0db-ef7a-4f5a-9598-e708a4764c34",
-            "x": -594,
-            "y": 1217,
-            "connections": [
-                {
-                    "a": 0,
-                    "b": 1,
-                    "node": "f375672b-78a5-4a86-971c-9d63afb2de76"
-                },
-                {
-                    "a": 0,
-                    "b": 2,
-                    "node": "0a74c8d3-b2b0-408c-90ba-96115033d9da"
-                }
-            ],
-            "precision": 0,
-            "preview": 0,
-            "previewDisabled": true,
-            "data": "{}"
         },
         {
             "type": "Graphlit.ClampNode",
@@ -944,8 +958,8 @@
         {
             "type": "Graphlit.UnlitTemplate",
             "guid": "31a6de1d-7e74-41cb-b79d-921e8cbf1dc4",
-            "x": 1635,
-            "y": -13,
+            "x": 1685,
+            "y": -72,
             "connections": [
                 {
                     "a": 3,
@@ -1082,8 +1096,8 @@
         {
             "type": "Graphlit.ColorPropertyNode",
             "guid": "4d82454a-f565-47b5-a620-4173c6dade03",
-            "x": -333,
-            "y": -53,
+            "x": -422,
+            "y": -49,
             "connections": [],
             "precision": 0,
             "preview": 0,
@@ -1209,8 +1223,8 @@
         {
             "type": "Graphlit.MultiplyNode",
             "guid": "702b1d2b-a3b7-47f1-90f7-261374d21c76",
-            "x": -347,
-            "y": 1480,
+            "x": -339,
+            "y": 1394,
             "connections": [
                 {
                     "a": 0,
@@ -1235,9 +1249,19 @@
             "y": 1183,
             "connections": [
                 {
-                    "a": 3,
+                    "a": 0,
                     "b": 9,
-                    "node": "26d1b0db-ef7a-4f5a-9598-e708a4764c34"
+                    "node": "91b8d6e8-3c6b-4c30-8429-3a430717e2c9"
+                },
+                {
+                    "a": 0,
+                    "b": 10,
+                    "node": "e60c1170-7fc8-4681-98d7-86a53768473b"
+                },
+                {
+                    "a": 0,
+                    "b": 11,
+                    "node": "0a0b2077-bec6-40ff-93f0-7f00e8075f88"
                 },
                 {
                     "a": 0,
@@ -1297,8 +1321,8 @@
         {
             "type": "Graphlit.BooleanPropertyNode",
             "guid": "7d56c0f3-ee50-42cc-9e0d-197f79161b2e",
-            "x": -448,
-            "y": 1379,
+            "x": -489,
+            "y": 1279,
             "connections": [],
             "precision": 0,
             "preview": 0,
@@ -1508,6 +1532,17 @@
             "preview": 0,
             "previewDisabled": true,
             "data": ""
+        },
+        {
+            "type": "Graphlit.FloatPropertyNode",
+            "guid": "91b8d6e8-3c6b-4c30-8429-3a430717e2c9",
+            "x": -387,
+            "y": 1044,
+            "connections": [],
+            "precision": 0,
+            "preview": 0,
+            "previewDisabled": true,
+            "data": "{\"_ref\":\"31c7eca6-4320-4f77-bc6a-dd3a46ed05d9\"}"
         },
         {
             "type": "Graphlit.FloatNode",
@@ -1879,6 +1914,17 @@
         },
         {
             "type": "Graphlit.FloatPropertyNode",
+            "guid": "e60c1170-7fc8-4681-98d7-86a53768473b",
+            "x": -449,
+            "y": 1106,
+            "connections": [],
+            "precision": 0,
+            "preview": 0,
+            "previewDisabled": true,
+            "data": "{\"_ref\":\"05a36fb9-09a5-4568-840b-49afa6686839\"}"
+        },
+        {
+            "type": "Graphlit.FloatPropertyNode",
             "guid": "e9c4e744-b144-4b58-9986-1fc60266c6c2",
             "x": -994,
             "y": 1554,
@@ -1956,21 +2002,10 @@
             "data": "{\"_space\":1}"
         },
         {
-            "type": "Graphlit.FloatPropertyNode",
-            "guid": "f375672b-78a5-4a86-971c-9d63afb2de76",
-            "x": -807,
-            "y": 1183,
-            "connections": [],
-            "precision": 0,
-            "preview": 0,
-            "previewDisabled": true,
-            "data": "{\"_ref\":\"a0bf2262-61ab-4d00-a724-829206816801\"}"
-        },
-        {
             "type": "Graphlit.ColorPropertyNode",
             "guid": "f5d4e16f-58c1-4333-a029-aa5bff065f50",
-            "x": -539,
-            "y": 1418,
+            "x": -478,
+            "y": 1394,
             "connections": [],
             "precision": 0,
             "preview": 0,
@@ -1998,15 +2033,14 @@
     "groups": [
         {
             "x": -1091,
-            "y": 1124,
+            "y": 985,
             "title": "Lighting",
             "elements": [
                 "03b4cff7-f807-4960-a0a8-60837a8ddbf3",
                 "05559c03-8aec-49d4-84bd-a6376e824df5",
                 "09eac434-e4ca-40af-b236-c78cc86a722e",
-                "0a74c8d3-b2b0-408c-90ba-96115033d9da",
+                "0a0b2077-bec6-40ff-93f0-7f00e8075f88",
                 "15d1285e-f392-4bcf-8058-8dff5328ccd1",
-                "26d1b0db-ef7a-4f5a-9598-e708a4764c34",
                 "38cf5725-a89c-4bbf-b2aa-0605d67b7f71",
                 "43c0f898-756e-4e4f-a191-bf08752cf3a7",
                 "6ba81279-ab96-4ab4-8c44-7100abac8148",
@@ -2017,6 +2051,7 @@
                 "7d56c0f3-ee50-42cc-9e0d-197f79161b2e",
                 "8543ef4f-f192-4dcf-b642-aeda5cdb1964",
                 "8d377080-f1ac-480a-8beb-6a0663c13db6",
+                "91b8d6e8-3c6b-4c30-8429-3a430717e2c9",
                 "ae19ad00-7dd5-411d-b7cb-7062d02612c1",
                 "b1c99450-2100-4bdb-bfab-d69ea113287f",
                 "b3ffd124-4dbc-4dbf-a223-3ae8bbf4dfa5",
@@ -2024,8 +2059,8 @@
                 "bbe76369-2e70-48cb-9560-9d5ebc57b20b",
                 "be53a036-3509-4c40-a964-96daf3ef8e4d",
                 "cb830d7c-805a-493f-a573-3a5784b7198e",
+                "e60c1170-7fc8-4681-98d7-86a53768473b",
                 "e9c4e744-b144-4b58-9986-1fc60266c6c2",
-                "f375672b-78a5-4a86-971c-9d63afb2de76",
                 "f5d4e16f-58c1-4333-a029-aa5bff065f50"
             ]
         }
